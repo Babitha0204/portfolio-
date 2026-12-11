@@ -55,12 +55,6 @@ function App() {
 
         <div className="about-content">
 
-          <img
-            src="/profile.jpeg"
-            alt="Babitha"
-            className="about-circle"
-          />
-
           <div>
             <h3>Full Stack Developer</h3>
 
